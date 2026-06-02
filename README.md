@@ -1,30 +1,41 @@
 # WriteIDE Releases
 
-**Download the latest version of WriteIDE - Free desktop writing tool for LitRPG authors**
+**Download the latest version of WriteIDE — the free desktop writing tool for LitRPG authors.**
 
 [![Latest Release](https://img.shields.io/github/v/release/Moshik21/WritingIDE-Releases)](https://github.com/Moshik21/WritingIDE-Releases/releases/latest)
-[![Platform](https://img.shields.io/badge/Platform-macOS%20(Apple%20Silicon)-blue)](https://github.com/Moshik21/WritingIDE-Releases/releases/latest)
-[![License](https://img.shields.io/badge/License-Free%20Forever-green)](https://writeide.com)
+[![Platforms](https://img.shields.io/badge/Platforms-macOS%20%7C%20Windows%20%7C%20Linux-3fb6a0)](https://github.com/Moshik21/WritingIDE-Releases/releases/latest)
+[![License](https://img.shields.io/badge/License-Free%20Forever-2e6b4f)](https://writeide.com)
 
 ---
 
-## 📥 Download Latest Version
+## 📥 Download v0.4.6
 
-### [**→ Download WriteIDE v0.1.3 for macOS (M1/M2/M3)**](https://github.com/Moshik21/WritingIDE-Releases/releases/latest)
+| Platform | Download |
+|----------|----------|
+| **macOS** — Apple Silicon, signed & notarized | [WriteIDE-mac-arm64.dmg](https://github.com/Moshik21/WritingIDE-Releases/releases/latest/download/WriteIDE-mac-arm64.dmg) |
+| **Windows** — installer + portable (x64) | [Latest Release →](https://github.com/Moshik21/WritingIDE-Releases/releases/latest) |
+| **Linux** — AppImage · .deb · tar.gz (x64) | [Latest Release →](https://github.com/Moshik21/WritingIDE-Releases/releases/latest) |
 
-**Requirements:** macOS 11+ with Apple Silicon (M1, M2, M3, M4, M5)
-
-**Size:** ~118 MB | **Status:** Signed & Notarized by Apple ✅
+> **macOS:** requires macOS 11+ on Apple Silicon (M1–M4). Signed & notarized by Apple ✅
+> Every platform auto-updates in the background — download once, never again.
 
 ---
 
 ## 🚀 Installation
 
-1. Download the `.dmg` file from [Latest Release](https://github.com/Moshik21/WritingIDE-Releases/releases/latest)
-2. Open the DMG
-3. Drag WriteIDE to Applications folder
-4. Double-click to launch (no security warnings!)
-5. **Future updates install automatically** - never download manually again!
+### macOS
+1. Download the `.dmg`
+2. Open it and drag **WriteIDE** into your Applications folder
+3. Launch it — no security warnings (it's notarized)
+
+### Windows
+1. Download the installer (`WriteIDE-*-win-x64.exe`) or the portable build (`*-portable.exe`)
+2. Run the installer (you can choose the install location) or just run the portable `.exe`
+
+### Linux
+1. **AppImage:** `chmod +x WriteIDE-*.AppImage` then run it
+2. **Debian/Ubuntu:** `sudo dpkg -i WriteIDE-*-amd64.deb`
+3. **Other:** extract the `tar.gz` and run the binary
 
 ---
 
@@ -36,14 +47,16 @@ Eliminate the "40 Chapter Correction" nightmare. Insert stat blocks that always 
 
 ### Features
 
-- ✅ **Point-in-Time Stat Tracking** - Query stats at any scene
-- ✅ **Auto-Updating Stat Blocks** - Insert once, updates everywhere
-- ✅ **Flow Commands** - `/statblock`, `/level`, `/loot` - stay in writing flow
-- ✅ **Any Stat System** - D&D, Cultivation, Tier-based, custom
-- ✅ **Export Everywhere** - Royal Road (BBCode), Word, PDF, Markdown
-- ✅ **Version Control** - Automatic hourly backups
-- ✅ **Keyboard-First** - Zero-mouse operation (60% faster)
-- ✅ **Works Offline** - Desktop app, no cloud dependency
+- ✅ **Point-in-Time Stat Tracking** — query stats at any scene
+- ✅ **Auto-Updating Stat Blocks** — insert once, updates everywhere
+- ✅ **Flow Commands** — `/statblock`, `/level`, `/loot`, `/quest` — stay in the writing flow
+- ✅ **Any Stat System** — D&D, Cultivation, Tier-based, or fully custom
+- ✅ **Chapter (Scrivenings) + Scene editing** — write a whole chapter or one scene
+- ✅ **Outline view** — plan every scene through a structural framework
+- ✅ **Export Everywhere** — Royal Road (BBCode), Word (DOCX), PDF, Markdown
+- ✅ **Version History** — automatic periodic backups
+- ✅ **Keyboard-First** — zero-mouse operation
+- ✅ **Works Offline** — local-first desktop app, no cloud dependency
 
 **100% FREE forever.** No credit card. No limits.
 
@@ -52,84 +65,5 @@ Eliminate the "40 Chapter Correction" nightmare. Insert stat blocks that always 
 ## 📚 Resources
 
 - **Website:** https://writeide.com
-- **Documentation:** See in-app Help (press `?` in the app)
+- **Documentation:** in-app Help (press `?`)
 - **Bug Reports:** [Open an issue](https://github.com/Moshik21/WritingIDE-Releases/issues)
-- **Email:** hello@writeide.com
-
----
-
-## 🔄 Auto-Updates
-
-After first install, WriteIDE automatically checks for updates:
-- Checks on launch (after 10 seconds)
-- Downloads in background
-- Prompts to restart when ready
-- **You never manually download again!**
-
-From v0.1.3 → v0.1.4 → v0.1.5 → forever ✅
-
----
-
-## 📋 Changelog
-
-### v0.1.3 (November 2025)
-- Improved welcome screen with quick start guide
-- Enhanced keyboard navigation (Tab through pickers)
-- Fixed database migrations packaging
-- Added zod dependency for AI SDK
-
-### v0.1.2 (November 2025)
-- Fixed critical packaging bugs
-- Database migrations now included
-- Project creation working
-
-### v0.1.1 (November 2025)
-- Initial beta release
-- Complete MVP feature set
-- Signed & notarized by Apple
-
----
-
-## 💬 Community
-
-- **Discord:** Private beta testers only (request invite via email)
-- **Reddit:** r/LitRPG, r/ProgressionFantasy
-- **Royal Road:** Search for "WriteIDE" in writing discussions
-
----
-
-## ⚖️ License & Source Code
-
-**Application:** 100% FREE to use
-**Source Code:** Private (available upon request for security audits)
-**Releases:** Public (this repository)
-
-This repository contains ONLY compiled releases. Source code is maintained privately.
-
-**Commercial Use Prohibited:** You may not use WriteIDE (binary or source) to create competing products. See full license terms at https://writeide.com/license
-
----
-
-## 🐛 Found a Bug?
-
-[Open an issue](https://github.com/Moshik21/WritingIDE-Releases/issues) with:
-- Your macOS version
-- WriteIDE version (shown in Settings)
-- Steps to reproduce
-- Expected vs actual behavior
-
-We respond within 24-48 hours.
-
----
-
-## 🙏 About
-
-Built by a LitRPG author who spent 40+ hours fixing stat inconsistencies and said "there has to be a better way."
-
-**The tool I wish I had when I started my series.**
-
-Now available for free to every LitRPG author who's lived the stat-tracking nightmare.
-
----
-
-**© 2025 WriteIDE | All Rights Reserved**
