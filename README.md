@@ -8,7 +8,7 @@
 
 ---
 
-## 📥 Download v0.4.6
+## 📥 Download v0.4.7
 
 | Platform | Download |
 |----------|----------|
